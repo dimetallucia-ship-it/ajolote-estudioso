@@ -1,0 +1,32 @@
+AJOLOTE ESTUDIOSO - paquete para instalar en el celular
+
+QUE ES
+Una app web que se instala en el celular y funciona sin internet.
+Pesa unos 60 KB y no usa fuentes ni librerias externas para lo basico.
+
+COMO PUBLICARLA (una sola vez, gratis)
+Subi esta carpeta completa a cualquier hosting de paginas estaticas con HTTPS,
+por ejemplo Netlify, Cloudflare Pages o GitHub Pages. Tiene que ser HTTPS:
+sin eso el celular no deja instalarla ni usarla sin conexion.
+
+COMO INSTALARLA EN EL CELULAR
+1. Abri el link en Chrome (o el navegador del celular).
+2. Menu (los tres puntos) y "Instalar aplicacion" o "Agregar a pantalla principal".
+3. Abrila una vez con internet. Desde ahi funciona sin conexion.
+
+QUE FUNCIONA SIN INTERNET
+- Cargar tareas, dividirlas en pasos, modo foco, pausas, ajolote y puntos.
+- Estudiar las lecciones que ya estaban armadas.
+
+QUE NECESITA INTERNET
+- Leer un PDF (se descarga una libreria la primera vez). Pegar el texto
+  funciona siempre, con o sin PDF.
+- Armar lecciones nuevas: se hace con la IA que tengas en el celular
+  (ChatGPT, Gemini, etc.), copiando el pedido y pegando la respuesta.
+
+NOTAS
+- Los datos quedan guardados en el celular. Si se borran los datos del
+  navegador, se pierden.
+- Modo liviano: se activa solo en celulares lentos. Se puede cambiar en el inicio.
+- Si actualizas los archivos en el hosting, el celular toma la version nueva
+  la proxima vez que abre la app con internet.
